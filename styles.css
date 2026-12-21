@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600&display=swap');
 
 :root{--t-h1s:clamp(2.281rem, 1.391rem + 3.955vw, 4.110rem);--t-xs:clamp(0.790rem, 0.742rem + 0.214vw, 0.889rem);--t-s:clamp(0.889rem, 0.835rem + 0.240vw, 1.000rem);--t-m:clamp(1.000rem, 0.939rem + 0.270vw, 1.125rem);--t-l:clamp(1.125rem, 1.057rem + 0.304vw, 1.266rem);--t-h2:clamp(1.602rem, 1.504rem + 0.433vw, 1.802rem);--t-h1:clamp(2.566rem, 1.565rem + 4.449vw, 4.624rem);}
 *{box-sizing:border-box;margin:0;padding:0}
